@@ -24,3 +24,13 @@ https://github.com/topics/jekyll-theme
 
 https://github.com/blog/2464-use-any-theme-with-github-pages
 
+https://stackoverflow.com/questions/19109912/do-i-need-quotes-for-strings-in-yaml
+
+https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml
+
+https://jekyllrb.com/docs/variables/
+
+https://jekyllrb.com/docs/datafiles/
+
+https://gist.github.com/smutnyleszek/9803727
+
